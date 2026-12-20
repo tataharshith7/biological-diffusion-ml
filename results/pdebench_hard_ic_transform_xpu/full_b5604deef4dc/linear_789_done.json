@@ -1,0 +1,18 @@
+{
+  "transform": "linear",
+  "seed": 789,
+  "checkpoint": "./results/pdebench_spatiotemporal_sampling_xpu/full_20261219_181358/S3_T1_789_best.pt",
+  "reused_linear": true,
+  "best_epoch": 98,
+  "best_validation_mse": 0.00011730869300663471,
+  "training_time_seconds": 64.70099067687988,
+  "parameter_count": 99713,
+  "full_l2": 0.02966982312500477,
+  "time_l2": 0.028170354664325714,
+  "first_three_l2": 0.20316606760025024,
+  "early_l2": 0.07747884094715118,
+  "middle_l2": 0.01835360936820507,
+  "late_l2": 0.014037114568054676,
+  "early_left_rmse": 0.044577229768037796,
+  "negative_fraction": 0.018333359520034034
+}

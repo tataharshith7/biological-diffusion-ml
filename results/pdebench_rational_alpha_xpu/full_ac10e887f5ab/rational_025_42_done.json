@@ -1,0 +1,19 @@
+{
+  "transform": "rational_025",
+  "alpha": 0.025,
+  "seed": 42,
+  "checkpoint": "./results/pdebench_rational_alpha_xpu/full_ac10e887f5ab/rational_025_42_best.pt",
+  "reused_baseline": false,
+  "best_epoch": 98,
+  "best_validation_mse": 2.685192521312274e-05,
+  "training_time_seconds": 62.6361939907074,
+  "parameter_count": 99713,
+  "full_l2": 0.013407022692263126,
+  "time_l2": 0.013383389450609684,
+  "first_three_l2": 0.0763254314661026,
+  "early_l2": 0.03339133411645889,
+  "middle_l2": 0.009253961965441704,
+  "late_l2": 0.00784342922270298,
+  "early_left_rmse": 0.009895640425384045,
+  "negative_fraction": 0.019458279751314977
+}

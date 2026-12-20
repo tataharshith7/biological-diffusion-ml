@@ -1,0 +1,3 @@
+candidate,reference,profiles,reference_mean_relative_l2,candidate_mean_relative_l2,mean_difference_candidate_minus_reference,bootstrap_95_ci_lower,bootstrap_95_ci_upper,relative_improvement_percent,candidate_wins,reference_wins,ties,candidate_win_rate_percent,wilcoxon_statistic,wilcoxon_p_value,bootstrap_ci_excludes_zero
+early_time_sampling,baseline,1000,0.06275017326772213,0.05440100541859866,-0.00834916784912348,-0.008415864732246845,-0.008283589121382683,13.305410032099758,1000,0,0,100.0,0.0,3.325859118934513e-165,True
+early_time_weighted_loss,baseline,1000,0.06275017326772213,0.0554476833358407,-0.007302489931881428,-0.007398986371364445,-0.007205128510408104,11.637402020749054,1000,0,0,100.0,0.0,3.3258572475243253e-165,True

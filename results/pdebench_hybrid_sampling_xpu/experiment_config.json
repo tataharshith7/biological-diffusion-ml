@@ -1,0 +1,44 @@
+{
+  "strategies": {
+    "uniform": [
+      0.2,
+      0.4,
+      0.4
+    ],
+    "early_70": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "hybrid_A": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "hybrid_B": [
+      0.4,
+      0.35,
+      0.25
+    ],
+    "hybrid_C": [
+      0.5,
+      0.25,
+      0.25
+    ]
+  },
+  "seeds": [
+    21,
+    42,
+    123,
+    456,
+    789
+  ],
+  "epochs": 100,
+  "profiles_per_epoch": 512,
+  "profile_batch_size": 8,
+  "points_per_profile": 512,
+  "learning_rate": 0.001,
+  "early_time_fraction": 0.2,
+  "split_seed": 42,
+  "device": "Intel(R) Graphics [0x7d51]"
+}

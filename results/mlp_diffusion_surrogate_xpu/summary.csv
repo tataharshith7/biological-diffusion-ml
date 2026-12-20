@@ -1,0 +1,7 @@
+metric,value
+test_mse,4.852470715655514e-06
+test_mae,0.00155260870697845
+relative_l2_error,0.00467365188524127
+best_validation_mse,2.981037807483982e-06
+training_time_seconds,405.3409957719996
+parameter_count,50433

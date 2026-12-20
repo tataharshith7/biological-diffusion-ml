@@ -1,0 +1,18 @@
+{
+  "transform": "sqrt",
+  "seed": 123,
+  "checkpoint": "./results/pdebench_hard_ic_transform_xpu/full_b5604deef4dc/sqrt_123_best.pt",
+  "reused_linear": false,
+  "best_epoch": 89,
+  "best_validation_mse": 4.4120355596533045e-05,
+  "training_time_seconds": 63.92864513397217,
+  "parameter_count": 99713,
+  "full_l2": 0.01733112707734108,
+  "time_l2": 0.017703847959637642,
+  "first_three_l2": 0.08213050663471222,
+  "early_l2": 0.037475086748600006,
+  "middle_l2": 0.012694423086941242,
+  "late_l2": 0.013270251452922821,
+  "early_left_rmse": 0.016320539638400078,
+  "negative_fraction": 0.019168060604888616
+}

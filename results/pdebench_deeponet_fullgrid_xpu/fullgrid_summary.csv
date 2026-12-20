@@ -1,0 +1,15 @@
+metric,value
+test_profiles,1000
+spatial_points,1024
+time_points,101
+points_per_profile,103424
+global_mse,0.0006036344366424745
+global_relative_l2,0.06520874099009905
+mean_profile_mse,0.0006036344366424744
+mean_profile_relative_l2,0.06558884050168591
+median_profile_relative_l2,0.06370718767989345
+std_profile_relative_l2,0.007114193334016939
+p90_profile_relative_l2,0.07664108656736499
+worst_profile_relative_l2,0.08287853971303943
+best_profile_relative_l2,0.057611817175523494
+evaluation_time_seconds,19.739757299423218

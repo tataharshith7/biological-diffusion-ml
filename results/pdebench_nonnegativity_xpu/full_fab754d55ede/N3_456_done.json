@@ -1,0 +1,23 @@
+{
+  "experiment": "N3",
+  "transform": "rational_0005",
+  "alpha": 0.0005,
+  "lambda_neg": 10.0,
+  "seed": 456,
+  "checkpoint": "./results/pdebench_nonnegativity_xpu/full_fab754d55ede/N3_456_best.pt",
+  "reused_baseline": false,
+  "best_epoch": 95,
+  "best_validation_mse": 2.7160414902027696e-05,
+  "training_time_seconds": 59.90934085845947,
+  "parameter_count": 99713,
+  "full_l2": 0.013640986755490303,
+  "time_l2": 0.013758675195276737,
+  "first_three_l2": 0.0707855299115181,
+  "early_l2": 0.03352264687418938,
+  "middle_l2": 0.010244419798254967,
+  "late_l2": 0.0077349115163087845,
+  "early_left_rmse": 0.013605261221528053,
+  "negative_fraction": 0.002790847627243193,
+  "min_prediction": -0.015380416065454483,
+  "mean_negative_magnitude": 0.0021316884904029046
+}

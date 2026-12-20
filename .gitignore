@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Public PDEBench dataset
+data/pdebench/diff_sorp/1D_diff-sorp_NA_NA.h5

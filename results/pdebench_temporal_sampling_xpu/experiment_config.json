@@ -1,0 +1,30 @@
+{
+    "dataset": "data/pdebench/diff_sorp/1D_diff-sorp_NA_NA.h5",
+    "seeds": [
+        21,
+        42,
+        123,
+        456,
+        789
+    ],
+    "strategies": [
+        "baseline",
+        "early_time_sampling",
+        "early_time_weighted_loss"
+    ],
+    "split_seed": 42,
+    "train_profiles": 8000,
+    "validation_profiles": 1000,
+    "test_profiles": 1000,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "profiles_per_epoch": 512,
+    "profile_batch_size": 8,
+    "points_per_profile": 512,
+    "early_time_fraction": 0.2,
+    "early_sample_fraction": 0.7,
+    "early_weight_amplitude": 4.0,
+    "early_weight_decay": 0.1,
+    "hard_initial_condition": "u = c0 + t_normalised * raw_output",
+    "device": "Intel(R) Graphics [0x7d51]"
+}

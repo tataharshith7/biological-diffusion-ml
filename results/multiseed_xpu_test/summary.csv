@@ -1,0 +1,9 @@
+model,metric,mean,std
+MLP,test_mse,0.039799485355615616,0.0
+MLP,relative_l2_error,0.42743961559891197,0.0
+MLP,mean_squared_pde_residual,0.15624116361141205,0.0
+MLP,training_time_seconds,1.5929654230003507,0.0
+PINN,test_mse,0.002156043890863657,0.0
+PINN,relative_l2_error,0.10439066040157173,0.0
+PINN,mean_squared_pde_residual,0.034699805080890656,0.0
+PINN,training_time_seconds,1.8839635670010466,0.0

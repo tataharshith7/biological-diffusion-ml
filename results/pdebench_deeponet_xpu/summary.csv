@@ -1,0 +1,2 @@
+dataset_profiles,training_profiles,validation_profiles,test_profiles_evaluated,test_mse,test_relative_l2,test_relative_l2_std,training_time_seconds,trainable_parameters,best_validation_mse
+10000,8000,1000,200,0.0006039269406755921,0.06555115481838585,0.009015835906932824,124.28177523612976,66689,0.0005942286819336004

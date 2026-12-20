@@ -1,0 +1,34 @@
+{
+  "checkpoints": {
+    "./results/pdebench_nonnegativity_xpu/full_fab754d55ede/N1_21_best.pt": "b0bfc4ce39779f72d0856f6e713e3c988020578e10cf15b27a32c971f45bb215",
+    "./results/pdebench_nonnegativity_xpu/full_fab754d55ede/N2_21_best.pt": "95b5a972508139203a9ded568c7a70fc98ac77caf684c504a6b3b6dc0c3a9f7a",
+    "./results/pdebench_nonnegativity_xpu/full_fab754d55ede/N3_21_best.pt": "97a67fdf76fbf050c8f28de381165a5a5a0d347923667a74cc1669a374c6a96f",
+    "./results/pdebench_rational_alpha_fine_xpu/full_cb7adf5f98bd/rational_0005_21_best.pt": "d109119938bb1ab6f7e35156e15c9dde3aa6e9430d9f78cf487bdf37e1a39989"
+  },
+  "data": "./data/pdebench/diff_sorp/1D_diff-sorp_NA_NA.h5",
+  "ids": [
+    "0987",
+    "0058",
+    "8631",
+    "8270",
+    "5696",
+    "0744",
+    "2747",
+    "6578",
+    "5069",
+    "9854",
+    "9613",
+    "2010",
+    "8954",
+    "5034",
+    "8809",
+    "1794"
+  ],
+  "mtime": 1797676817760524400,
+  "normalization": [
+    0.09986737370491028,
+    0.05802560970187187
+  ],
+  "quick": true,
+  "script": "65920b319d1dbb0396970f963ff5a84a3b7696a5ced42a8d76d7422a8c8a8594"
+}

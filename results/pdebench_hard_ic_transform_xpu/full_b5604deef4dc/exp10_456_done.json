@@ -1,0 +1,18 @@
+{
+  "transform": "exp10",
+  "seed": 456,
+  "checkpoint": "./results/pdebench_hard_ic_transform_xpu/full_b5604deef4dc/exp10_456_best.pt",
+  "reused_linear": false,
+  "best_epoch": 90,
+  "best_validation_mse": 7.635638758074492e-05,
+  "training_time_seconds": 67.17985081672668,
+  "parameter_count": 99713,
+  "full_l2": 0.023511771112680435,
+  "time_l2": 0.022602424025535583,
+  "first_three_l2": 0.15566277503967285,
+  "early_l2": 0.06397280097007751,
+  "middle_l2": 0.016020311042666435,
+  "late_l2": 0.009064404293894768,
+  "early_left_rmse": 0.03270674869418144,
+  "negative_fraction": 0.02027243434792698
+}

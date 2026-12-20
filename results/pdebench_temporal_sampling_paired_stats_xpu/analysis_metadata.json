@@ -1,0 +1,16 @@
+{
+    "input_file": "./results/pdebench_temporal_sampling_xpu/all_profile_results.csv",
+    "profile_count": 1000,
+    "seed_count": 5,
+    "strategies": [
+        "baseline",
+        "early_time_sampling",
+        "early_time_weighted_loss"
+    ],
+    "bootstrap_iterations": 10000,
+    "bootstrap_unit": "test profile",
+    "profile_errors_averaged_across_seeds": true,
+    "paired_test": "Wilcoxon signed-rank",
+    "confidence_interval": "Bootstrap percentile 95%",
+    "interpretation": "Negative candidate-minus-reference differences indicate lower error for the candidate."
+}

@@ -1,0 +1,43 @@
+{
+  "strategies": {
+    "hybrid_A": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "hybrid_45_35_20": [
+      0.45,
+      0.35,
+      0.2
+    ],
+    "hybrid_45_30_25": [
+      0.45,
+      0.3,
+      0.25
+    ],
+    "hybrid_55_25_20": [
+      0.55,
+      0.25,
+      0.2
+    ],
+    "hybrid_55_30_15": [
+      0.55,
+      0.3,
+      0.15
+    ]
+  },
+  "seeds": [
+    21,
+    42,
+    123,
+    456,
+    789
+  ],
+  "epochs": 100,
+  "profiles_per_epoch": 512,
+  "profile_batch_size": 8,
+  "points_per_profile": 512,
+  "learning_rate": 0.001,
+  "split_seed": 42,
+  "device": "Intel(R) Graphics [0x7d51]"
+}

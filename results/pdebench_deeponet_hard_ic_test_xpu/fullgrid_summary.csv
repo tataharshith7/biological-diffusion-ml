@@ -1,0 +1,18 @@
+metric,value
+test_profiles,1000
+spatial_points,1024
+time_points,101
+total_test_points,103424000
+global_mse,0.0006449884860453629
+global_mae,0.012712825274703526
+global_relative_l2,0.06740541579106488
+mean_profile_relative_l2,0.06773279934376478
+std_profile_relative_l2,0.004644985823946582
+median_profile_relative_l2,0.06595877185463905
+mean_profile_mse,0.0006449884856701829
+mean_profile_mae,0.012712825287133455
+best_profile_relative_l2,0.0629483163356781
+worst_profile_relative_l2,0.07901717722415924
+evaluation_time_seconds,31.655689239501953
+checkpoint_epoch,84
+device,Intel(R) Graphics [0x7d51]

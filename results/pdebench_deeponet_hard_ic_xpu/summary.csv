@@ -1,0 +1,16 @@
+metric,value
+profiles,10000
+training_profiles,8000
+validation_profiles,1000
+test_profiles,1000
+spatial_points,1024
+time_points,101
+epochs,100
+best_epoch,84
+best_validation_mse,0.0006773849891033024
+final_training_mse,0.001114760319069319
+final_validation_mse,0.0010405433276901022
+training_time_seconds,69.30313062667847
+trainable_parameters,99713
+hard_ic_max_absolute_error,0.0
+device,Intel(R) Graphics [0x7d51]
