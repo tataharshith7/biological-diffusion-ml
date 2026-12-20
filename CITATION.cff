@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use the code and cite PDEBench separately if you use its data."
+type: software
+title: "Biological Diffusion ML — Forward and inverse diffusion and diffusion-sorption benchmarks"
+authors:
+  - family-names: Tata
+    given-names: Harshith
+repository-code: "https://github.com/tataharshith7/biological-diffusion-ml"
+license: Apache-2.0
+keywords:
+  - diffusion
+  - physics-informed neural networks
+  - reduced-order modelling
+  - PDEBench

@@ -1,25 +1,32 @@
-# Virtual environments
+# Local Python environments and caches
 .venv/
 venv/
-
-# Python cache
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 .pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
 
-# Local secrets
+# Local configuration
 .env
 .env.*
 !.env.example
+.netrc
+.pypirc
+*.pem
+*.key
+*.p12
+*.pfx
 
-# Operating system files
+# OS and download metadata
 .DS_Store
-Thumbs.db.venv/
-venv/
-__pycache__/
-*.pyc
-.env
+Thumbs.db
+*:Zone.Identifier
 
-# Public PDEBench dataset
-data/pdebench/diff_sorp/1D_diff-sorp_NA_NA.h5
+# Download the PDEBench source data separately
+data/pdebench/**/*.h5
+data/pdebench/**/*.hdf5
+
+# Interrupted atomic writes from benchmark scripts
+results/**/*.tmp
