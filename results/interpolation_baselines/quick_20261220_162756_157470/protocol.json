@@ -1,0 +1,33 @@
+{
+  "quick": true,
+  "profiles": [
+    "0987",
+    "0058",
+    "8631",
+    "8270",
+    "5696",
+    "0744",
+    "2747",
+    "6578",
+    "5069",
+    "9854",
+    "9613",
+    "2010",
+    "8954",
+    "5034",
+    "8809",
+    "1794"
+  ],
+  "train_count": 8000,
+  "setup_seconds": 13.780222181,
+  "compute_ms_per_query": {
+    "mean": 0.19768887499793664,
+    "nearest": 0.09163756249819244,
+    "linear": 0.33991849999637225,
+    "cubic_pchip": 21.838293437497214
+  },
+  "timing_scope": "CPU array construction only, including PCHIP fit, excluding shared lookup, IO, scoring and projection. No neural timing.",
+  "aggregation": "Neural rows average five seed statistics. Baseline seed 0 denotes deterministic predictions.",
+  "interpolation": "Local shape-preserving cubic Hermite. Raw initial rows are not overwritten.",
+  "precision": "Float64 baselines vs archived float32 DeepONet scores"
+}
