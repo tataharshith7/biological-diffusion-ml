@@ -1,0 +1,5 @@
+,l2_pct,l2_pct,rmse,rmse,early_pct,early_pct,negative_fraction,negative_fraction
+,mean,std,mean,std,mean,std,mean,std
+mode,,,,,,,,
+projected,86.34201041666665,,0.3112235248445507,,72.724443,,0.0,
+raw,87.33286741666667,,0.314774499840759,,73.17501641666667,,0.16665538435833332,

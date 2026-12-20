@@ -1,0 +1,15 @@
+{
+  "config": [
+    4,
+    256,
+    10,
+    0.0005
+  ],
+  "fields": [
+    "depth",
+    "width",
+    "omega",
+    "lr"
+  ],
+  "criterion": "mean best sampled tuning MSE in last search stage"
+}

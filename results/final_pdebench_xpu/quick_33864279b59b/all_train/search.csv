@@ -1,0 +1,3 @@
+stage,candidate,seed,epochs,depth,width,omega,lr,tuning_mse
+1,0,1001,1,4,128,30,0.0001,0.09711936116218567
+1,1,1001,1,3,64,10,0.0001,0.10415717214345932
