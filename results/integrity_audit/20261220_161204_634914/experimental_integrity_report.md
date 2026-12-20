@@ -1,0 +1,89 @@
+# PDEBench experimental integrity audit
+
+Scope covers the named sampling, gate, penalty and evaluation runs. This audit cannot establish whether prior results influenced research decisions. The test set was inspected in earlier experiments.
+
+Exact duplicates use full trajectory hashes. Small initial concentration gaps alone do not imply leakage. Training statistics are compared with saved values, not model internals.
+
+- **PASS** spatiotemporal_sampling training — 8000 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** spatiotemporal_sampling tuning — 64 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** spatiotemporal_sampling protocol — split seed 42 and five expected training seeds
+- **PASS** hard_ic_transform training — 8000 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** hard_ic_transform tuning — 64 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** hard_ic_transform protocol — split seed 42 and five expected training seeds
+- **PASS** rational_alpha training — 8000 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** rational_alpha tuning — 64 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** rational_alpha protocol — split seed 42 and five expected training seeds
+- **PASS** rational_alpha_fine training — 8000 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** rational_alpha_fine tuning — 64 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** rational_alpha_fine protocol — split seed 42 and five expected training seeds
+- **PASS** nonnegativity training — 8000 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** nonnegativity tuning — 64 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** nonnegativity protocol — split seed 42 and five expected training seeds
+- **PASS** rational_holdout — 936 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** projection — 936 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** temporal_sampling train — 8000 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** temporal_sampling test — 1000 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** temporal_sampling validation — 1000 IDs, 0 repeats, 0 missing, 0 unexpected
+- **WARN** Earlier temporal validation reuse — 62 of the first 64 temporal validation IDs occur in projection evaluation. This is validation reuse, not evidence of training contamination.
+- **PASS** sampling_intensity_sweep train — 8000 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** sampling_intensity_sweep test — 1000 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** sampling_intensity_sweep validation — 64 IDs, 0 repeats, 0 missing, 0 unexpected
+- **PASS** HDF5 ID universe — 10000 numeric profiles
+- **PASS** Grid — 1024 spatial, 101 temporal points
+- **PASS** Constant initial conditions — maximum spatial span 0
+- **PASS** Nonnegative targets — 0 negative points
+- **PASS** Repeated trajectory_sha256 — 0 profiles in repeated groups, 0 groups span splits
+- **PASS** Repeated c0 — 0 profiles in repeated groups, 0 groups span splits
+- **INFO** secondary input coverage — median nearest C0 gap 7.56e-06, 0 outside training range
+- **INFO** test input coverage — median nearest C0 gap 8.723e-06, 0 outside training range
+- **INFO** tuning input coverage — median nearest C0 gap 8.981e-06, 0 outside training range
+- **PASS** Dataset stable during scan — modification time comparison
+- **PASS** spatiotemporal_sampling normalization — training mean and std (0.09986737370491028, 0.05802560970187187), saved [0.09986737370491028, 0.05802560970187187]
+- **PASS** hard_ic_transform normalization — training mean and std (0.09986737370491028, 0.05802560970187187), saved [0.09986737370491028, 0.05802560970187187]
+- **PASS** rational_alpha normalization — training mean and std (0.09986737370491028, 0.05802560970187187), saved [0.09986737370491028, 0.05802560970187187]
+- **PASS** rational_alpha_fine normalization — training mean and std (0.09986737370491028, 0.05802560970187187), saved [0.09986737370491028, 0.05802560970187187]
+- **PASS** nonnegativity normalization — training mean and std (0.09986737370491028, 0.05802560970187187), saved [0.09986737370491028, 0.05802560970187187]
+- **PASS** rational_holdout normalization — training mean and std (0.09986737370491028, 0.05802560970187187), saved [0.09986737370491028, 0.05802560970187187]
+- **PASS** projection normalization — training mean and std (0.09986737370491028, 0.05802560970187187), saved [0.09986737370491028, 0.05802560970187187]
+- **PASS** rational_holdout checkpoint inventory — 20 recorded
+- **PASS** rational_holdout rational_123_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_21_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_42_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_456_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_789_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_0005_123_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_0005_21_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_0005_42_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_0005_456_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_0005_789_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_0075_123_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_0075_21_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_0075_42_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_0075_456_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_0075_789_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_005_123_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_005_21_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_005_42_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_005_456_best.pt — SHA-256 comparison with saved manifest
+- **PASS** rational_holdout rational_005_789_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection checkpoint inventory — 20 recorded
+- **PASS** projection N1_123_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N1_21_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N1_42_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N1_456_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N1_789_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N2_123_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N2_21_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N2_42_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N2_456_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N2_789_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N3_123_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N3_21_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N3_42_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N3_456_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection N3_789_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection rational_0005_123_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection rational_0005_21_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection rational_0005_42_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection rational_0005_456_best.pt — SHA-256 comparison with saved manifest
+- **PASS** projection rational_0005_789_best.pt — SHA-256 comparison with saved manifest
