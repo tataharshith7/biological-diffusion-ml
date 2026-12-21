@@ -1,13 +1,20 @@
 cff-version: 1.2.0
 message: "Please cite this repository if you use the code and cite PDEBench separately if you use its data."
 type: software
-title: "Biological Diffusion ML — Forward and inverse diffusion and diffusion-sorption benchmarks"
+title: "Computational Diffusion Physics"
 authors:
   - family-names: Tata
     given-names: Harshith
-repository-code: "https://github.com/tataharshith7/biological-diffusion-ml"
+repository-code: "https://github.com/tataharshith7/computational-diffusion-physics"
 license: Apache-2.0
+abstract: >-
+  Code for forward and inverse diffusion experiments and a comparison of eight
+  predictors on simulated diffusion–sorption trajectories from PDEBench.
+  The accompanying report is titled Computational Modelling of Diffusion Phenomena
+  Using Numerical Methods and Scientific Machine Learning.
 keywords:
+  - computational physics
+  - scientific machine learning
   - diffusion
   - physics-informed neural networks
   - reduced-order modelling

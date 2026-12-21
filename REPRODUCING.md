@@ -1,14 +1,35 @@
-# Reproducing the diffusion experiments
+# Reproducing Computational Diffusion Physics
 
 Run commands from the repository root. Use a separate working copy for new experiments so that archived outputs stay intact.
 
-## Check the published numbers
+## Choose a starting point
+
+| Goal | Requirements | Expected output |
+| --- | --- | --- |
+| Check the archived scores | Python 3 standard library | Counts and eight full-data scores |
+| Plot the exact solution | NumPy and Matplotlib | Two PNG files |
+| Train and compare models | Intel XPU, PyTorch and PDEBench | Training records and comparison tables |
+
+The [research report](report/Diffusion_Research_Report.pdf) describes the validation protocol on pages 15–20. The final [per-seed scores](report/PDEBench_all_seed_scores.csv) and [winners](report/PDEBench_winners.csv) cover nine training sizes and five seed labels.
+
+## Check the archived scores
 
 ```bash
 python3 tools/verify_results.py
 ```
 
 The verifier reads the archived [full and reduced runs](results/final_pdebench_xpu/full_0ffc5ee3fdd3/comparisons/) and the two [report tables](report/). It checks 348 distinct evaluations, 288 aggregate means, 360 paired method rows and 45 winner rows. It needs neither PyTorch nor the HDF5 file. A passing check establishes consistency between these files, not independent scientific validation.
+
+## Plot the analytical solution
+
+In an environment with NumPy and Matplotlib, run the following from the project root. This regenerates the two analytical figures, so use a working copy. The noninteractive backend also works without a desktop display.
+
+```bash
+mkdir -p figures
+MPLBACKEND=Agg python3 src/analytical_solution.py
+```
+
+Inspect `figures/analytical_diffusion.png` and `figures/diffusion_profiles.png`. The boundaries stay at zero and the peak at the midpoint decays as the solution evolves. The script uses a normalized diffusivity of 0.1.
 
 ## Set up training
 
@@ -36,7 +57,7 @@ echo '8e48ab3efd39ab63524d92e85a4e0db46347b72e7c5b05edf81e1c9637a3ab2d  data/pde
 
 ## Run the final comparison
 
-Start with a small pipeline check. The shell function stops if a stage fails.
+Start with a small pipeline check using 128 PDEBench training profiles, 8 tuning profiles and 12 validation profiles. Quick mode uses seed 21 and reduced sizes of 32 and 64. Its scores are for debugging only. The shell function stops if a stage fails.
 
 ```bash
 run_diffusion_study() {

@@ -1,16 +1,33 @@
-# Biological Diffusion ML
+# Computational Diffusion Physics
 
-**Harshith Tata** · Computational study of one-dimensional diffusion and diffusion–sorption
+**Computational Modelling of Diffusion Phenomena Using Numerical Methods and Scientific Machine Learning**  
+Harshith Tata
 
 [Research report (PDF)](report/Diffusion_Research_Report.pdf) · [All seed-level scores](report/PDEBench_all_seed_scores.csv) · [Winners by size and seed](report/PDEBench_winners.csv) · [Reproduction guide](REPRODUCING.md)
 
-How much does a neural network add when one scalar determines a whole concentration field? This project starts with the exact solution of the diffusion equation, estimates unknown diffusivities from noisy observations, and compares eight predictors on the PDEBench diffusion–sorption dataset.
+How much physics does a model need to predict diffusion? The answer depends on what the observations tell us.
 
-On this benchmark, **linear interpolation had the lowest RMSE, PCHIP had the lowest mean relative L2, and POD-ResNet led the neural networks on both metrics**. The distinction matters because large absolute errors have more influence on RMSE than on mean relative L2.
+- **Sparse observations.** For a one-dimensional diffusion problem with 100 noisy measurements, enforcing the governing equation reduced mean relative L2 error from **5.310% to 0.258%** across five seeds.
+- **Unknown diffusivity.** A model could fit the concentration field closely while still estimating the spatially varying diffusion coefficient poorly.
+- **Dense simulation data.** On PDEBench, a single scalar specifies the initial field. With 8,000 training profiles, **PCHIP** gave the lowest mean relative L2 error and **linear interpolation** gave the lowest RMSE. **POD-ResNet** led the five neural models on both measures.
+
+## From the diffusion equation to a benchmark
+
+For constant diffusivity $D$, concentration $C(x,t)$ evolves according to
+
+$$
+\frac{\partial C}{\partial t}=D\frac{\partial^2 C}{\partial x^2}.
+$$
+
+With zero concentration at both ends of the unit interval and $C(x,0)=\sin(\pi x)$, the exact solution is $C(x,t)=e^{-D\pi^2 t}\sin(\pi x)$. This gives a reference for checking a learned field at locations where no measurements were supplied.
+
+![Analytical concentration field for the one-dimensional diffusion equation](figures/analytical_diffusion.png)
+
+The later experiments use PDEBench simulations of nonlinear diffusion with sorption. Each initial concentration is spatially uniform. The task is to map that one value to an entire trajectory. Dense coverage of a single input axis makes nearby simulations useful predictors.
 
 ## Full training results
 
-Each method predicts 101 time slices at 1,024 positions from one spatially uniform initial concentration. The table uses 8,000 training profiles, 64 tuning profiles and 936 secondary validation profiles. Scores use nonnegative projection. Lower is better.
+Each method predicts 101 time slices at 1,024 positions from one spatially uniform initial concentration. The table uses 8,000 training profiles, 64 tuning profiles and 936 secondary validation profiles. Predictions are clipped at zero before scoring. Lower is better for both metrics. Relative L2 measures error relative to each trajectory’s size. RMSE gives more weight to large absolute errors.
 
 | Method | Mean relative L2 (%) | RMSE in concentration units |
 | --- | ---: | ---: |
@@ -59,14 +76,14 @@ POD stands for proper orthogonal decomposition. It compresses each trajectory in
 The CSV checker uses only the Python standard library. Skip large Git LFS downloads to review the results.
 
 ```bash
-GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/tataharshith7/biological-diffusion-ml.git
-cd biological-diffusion-ml
+GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/tataharshith7/computational-diffusion-physics.git
+cd computational-diffusion-physics
 python3 tools/verify_results.py
 ```
 
-The checker recalculates table means and winners from the committed run scores. It does not rerun model training. See [REPRODUCING.md](REPRODUCING.md) for the dataset checksum, Intel XPU setup and training commands.
+The checker recalculates table means and winners from the committed run scores. It checks the arithmetic of 348 saved evaluations without rerunning training. See [REPRODUCING.md](REPRODUCING.md) for the dataset checksum, Intel XPU setup and training commands.
 
-## Attribution and license
+## Citation and license
 
 The original source code is licensed under [Apache-2.0](LICENSE). This grant covers the original code only. The report, figures, data, generated results and model weights are outside that grant. Third-party materials retain their own terms.
 
