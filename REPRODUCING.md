@@ -10,7 +10,7 @@ Run commands from the repository root. Use a separate working copy for new exper
 | Plot the exact solution | NumPy and Matplotlib | Two PNG files |
 | Train and compare models | Intel XPU, PyTorch and PDEBench | Training records and comparison tables |
 
-The [research report](report/Diffusion_Research_Report.pdf) describes the validation protocol on pages 15–20. The final [per-seed scores](report/PDEBench_all_seed_scores.csv) and [winners](report/PDEBench_winners.csv) cover nine training sizes and five seed labels.
+The [research report](report/Computational_Diffusion_Research_Report.pdf) describes the validation protocol on pages 15–20. The final [per-seed scores](report/PDEBench_all_seed_scores.csv) and [winners](report/PDEBench_winners.csv) cover nine training sizes and five seed labels.
 
 ## Check the archived scores
 

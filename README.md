@@ -3,7 +3,7 @@
 **Computational Modelling of Diffusion Phenomena Using Numerical Methods and Scientific Machine Learning**  
 Harshith Tata
 
-[Research report (PDF)](report/Diffusion_Research_Report.pdf) · [All seed-level scores](report/PDEBench_all_seed_scores.csv) · [Winners by size and seed](report/PDEBench_winners.csv) · [Reproduction guide](REPRODUCING.md)
+[Research report (PDF)](report/Computational_Diffusion_Research_Report.pdf) · [All seed-level scores](report/PDEBench_all_seed_scores.csv) · [Winners by size and seed](report/PDEBench_winners.csv) · [Reproduction guide](REPRODUCING.md)
 
 How much physics does a model need to predict diffusion? The answer depends on what the observations tell us.
 
@@ -69,7 +69,7 @@ The results are **exploratory validation estimates**. Earlier development inspec
 | How many coefficients are needed for reconstruction? | [POD rank study](src/analyse_pod_rank_xpu.py), [coefficient predictors](src/benchmark_pod_coefficients_xpu.py), [sample efficiency](src/benchmark_pod_scarcity_xpu.py) |
 | How do the final models compare? | [SIREN and shared evaluation code](src/train_siren_xpu.py), [final comparison report](results/final_pdebench_xpu/full_0ffc5ee3fdd3/comparisons/report.md) |
 
-POD stands for proper orthogonal decomposition. It compresses each trajectory into coefficients that the model predicts from the initial concentration. PCHIP is a shape-preserving piecewise cubic interpolator. The [30-page report](report/Diffusion_Research_Report.pdf) explains the equations and includes all final size–seed tables on pages 21–29.
+POD stands for proper orthogonal decomposition. It compresses each trajectory into coefficients that the model predicts from the initial concentration. PCHIP is a shape-preserving piecewise cubic interpolator. The [30-page report](report/Computational_Diffusion_Research_Report.pdf) explains the equations and includes all final size–seed tables on pages 21–29.
 
 ## Verify the results without a GPU
 
